@@ -1,15 +1,15 @@
 Welcome to the The-Movie-DB-Kotlin wiki!
 API: https://www.themoviedb.org/documentation/api
-Kotlin
+Kotlin: https://kotlinlang.org/docs/reference/
 
-RxJava 2, RxAndroid
+RxJava 2, RxAndroid: https://github.com/ReactiveX/RxJava
 
-Retrofit 2
+Retrofit 2: https://github.com/square/retrofit
 
-Dagger 2
+Dagger 2: https://github.com/google/dagger
 
-Room
+Room: https://developer.android.com/topic/libraries/architecture/room.html
 
-Live data
+Live data: https://developer.android.com/topic/libraries/architecture/livedata.html
 
-MVVM
+MVVM: 
